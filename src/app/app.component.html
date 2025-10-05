@@ -1,0 +1,15 @@
+<hello name="{{ name }}"></hello>
+<h2>Pure vs Impure Pipe Example</h2>
+
+<button (click)="addItem()">Add Item (Mutate Array)</button>
+<button (click)="replaceArray()">Replace Array (New Reference)</button>
+
+<div class="box">
+  <h3>Pure Pipe Output:</h3>
+  <p>{{ items | pureList }}</p>
+</div>
+
+<div class="box">
+  <h3>Impure Pipe Output:</h3>
+  <p>{{ items | impureList }}</p>
+</div>
